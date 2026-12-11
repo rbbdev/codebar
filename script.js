@@ -3,9 +3,18 @@ const barcodeInput = document.getElementById('barcodeInput');
 const generateBtn = document.getElementById('generateBtn');
 const clearBtn = document.getElementById('clearBtn');
 const barcodeDisplay = document.getElementById('barcodeDisplay');
+const dockInboundCode = document.getElementById('generatedockInbound');
 
 // Mensaje inicial
 barcodeDisplay.innerHTML = '<p class="placeholder-message">El código de barras aparecerá aquí</p>';
+
+
+
+function generateInboundCode() {
+    barcodeInput.value = "DOCK - INBOUND";
+    generateBarcode();
+}
+
 
 // Función para generar el código de barras
 function generateBarcode() {
@@ -52,6 +61,7 @@ function clearInput() {
 // Event listeners
 generateBtn.addEventListener('click', generateBarcode);
 clearBtn.addEventListener('click', clearInput);
+dockInboundCode.addEventListener('click',generateInboundCode);
 
 // Permitir generar con Enter
 barcodeInput.addEventListener('keypress', function(event) {
