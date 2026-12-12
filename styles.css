@@ -173,6 +173,22 @@ input[type="text"]:focus {
     }
 }
 
+.contenedor {
+    display: flex;
+    align-items: center;
+    gap: 150px;
+}
+
+.contenedor img {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+}
+
+.contenedor p {
+    margin: 0;
+}
+
 
 /*****************************************************   PICKER SECTION     **************************************************/
 
