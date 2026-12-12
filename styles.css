@@ -11,8 +11,10 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 10px;
+    /* padding: 10px; */
+    padding: 5px;
 }
+
 
 .container {
     background: white;
@@ -68,6 +70,12 @@ input[type="text"]:focus {
     margin-bottom: 30px;
 }
 
+
+.divLocation
+{
+    align-items: center;
+    text-align: center;
+}
 .btn {
     flex: 1;
     padding: 12px 25px;
@@ -106,8 +114,8 @@ input[type="text"]:focus {
 }
 
 .btn-option:hover{
-   transform: translateY(-5px);
-   box-shadow: 0 5px 15px rgba(53, 190, 12, 0.4);
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(53, 190, 12, 0.4);
 }
 
 .btn:active {
@@ -175,14 +183,6 @@ input[type="text"]:focus {
     --spacer-height: calc(var(--item-height) * ((var(--visible-items) - 1) / 2)); 
 }
 
-body {
-  background-color: #f3f4f6;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 100vh;
-  padding: 5px;
-}
 
 
 .picker-title {

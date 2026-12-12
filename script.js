@@ -1,11 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
 
-/************************************************************************************************************************** */
-/************************************************************************************************************************** */
-
   // Obtener elementos del DOM
-  const btnOption = document.getElementById('btnOpcion');
-  const locationOption = document.getElementById('divLocation');
+
   const textOption = document.getElementById('divTxt');
   
   const barcodeInput = document.getElementById('barcodeInput');
@@ -24,24 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
   clearBtn.addEventListener('click', clearInput);
   dockInboundCode.addEventListener('click',generateInboundCode);
   inServiceCode.addEventListener('click',generateInService);
-
-  // Botón Opcion: muestra el div que corresponda a la acción
-  btnOption.addEventListener('click', () => {
-    // clearInput();
-    barcodeInput.focus();
-    var optionEnabled = btnOption.innerText;
-
-    if (optionEnabled=="Ubicación"){
-      btnOption.innerText = "Texto";
-      barcodeInput.placeholder = "Ubicación a transformar";
-    }
-    else{
-      btnOption.innerText = "Ubicación";
-      barcodeInput.placeholder = "Dato a transformar";
-      barcodeInput.value = "";
-    }
-    locationOption.hidden = !locationOption.hidden;
-  });
+  
 
   function generateInboundCode() {
     barcodeInput.value = "DOCK - INBOUND";
@@ -108,12 +87,6 @@ document.addEventListener('DOMContentLoaded', () => {
       barcodeInput.focus();
   });
 
-
-
-
-
-  /**************************************************************************************************************************
-  --------------------------------------------------------------------------------------------------------------------------*/
 
 
   // ==========================================
@@ -364,11 +337,7 @@ document.addEventListener('DOMContentLoaded', () => {
       .map(item => (includeLabel ? `${item.label}: ${item.formatted}` : item.formatted))
       .join(separator);
 
-      // resultadoEl.textContent = texto;
-      if(btnOption.innerText=="Texto"){
-        barcodeInputText.value = texto;
-      }   
-  
+      barcodeInputText.value = texto;
   }
 
   columnsMeta.forEach(({ column, options, itemElements }) => {
