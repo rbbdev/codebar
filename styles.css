@@ -35,7 +35,7 @@ h1 {
 .subtitle {
     text-align: center;
     color: #666;
-    margin-bottom: 30px;
+    margin-bottom: 10px;
     font-size: 0.95em;
 }
 
@@ -176,7 +176,7 @@ input[type="text"]:focus {
 .contenedor {
     display: flex;
     align-items: center;
-    gap: 150px;
+    gap: 50px;
 }
 
 .contenedor img {
